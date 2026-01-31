@@ -1,7 +1,7 @@
  
 # 💡 ESP32 10-LED Controller Board
 
-Building on the earlier **5V DC Regulated Power Supply**, this project steps into active control with the **ESP32 10-LED Controller Board**. Instead of just supplying power, this design uses a powerful microcontroller to intelligently drive a colorful LED array, making it ideal for experiments, indicators, and interactive lighting projects.
+This project steps into active control with the **ESP32 10-LED Controller Board**. Instead of just supplying power, this design uses a powerful microcontroller to intelligently drive a colorful LED array, making it ideal for experiments, indicators, and interactive lighting projects.
 
 ---
 
